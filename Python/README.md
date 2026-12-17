@@ -1,7 +1,19 @@
 # Modèles scientifiques Python
 
-Déposer les sources, les données d'entrée et un fichier `requirements.txt` avec les versions des dépendances. Indiquer la version Python retenue et la commande de lancement réelle.
+Python 3.10 ou plus (testé avec 3.12.3). Aucune dépendance externe.
 
-Séparer les bilans, les propriétés thermodynamiques, les équilibres solide-liquide, le solveur et les scénarios. Ajouter les contrôles utiles : fermeture des bilans, cohérence des unités, valeurs limites et comparaison à des données de référence.
+Lancement, depuis la racine du dépôt : `python Python/scenarios.py` (résultats dans `Resultats/`).
 
-Aucun modèle scientifique n'est implémenté dans cette structure initiale.
+| Fichier | Rôle |
+|---|---|
+| `data/` | données d'entrée et référence |
+| `config.py` | constantes et paramètres |
+| `thermodynamics.py` | propriétés, évaporation, cinétique |
+| `equilibres.py` | équilibre solide-liquide |
+| `process_model.py` | bilans par opération |
+| `solveur.py` | boucle de recyclage |
+| `scenarios.py` | scénarios et sensibilité |
+| `controles.py` | fermeture, lithium, limites, comparaison |
+| `logger_manager.py` | journal et alertes |
+
+La référence provient du cahier des charges ; elle reste à confirmer avec DWSIM.

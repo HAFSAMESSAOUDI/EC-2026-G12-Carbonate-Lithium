@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Li₂CO₃ : salle de contrôle</title><script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<link rel="stylesheet" href="style.css">
+<header><h1>Récupération du lithium : salle de contrôle</h1>Saumure → bassins solaires → purification → Li₂CO₃<div id="bassins"></div></header>
+<main><aside id="ctl"><h2>Réglages</h2><label>Évaporation<select id="mode_evap"><option value="taux">par taux</option><option value="solaire">solaire</option></select></label></aside>
+<div><section id="alertes" aria-live="polite"></section><section id="kpi"></section>
+<section><div id="g1"></div><div id="g2"></div><div id="g3"></div></section>
+<section><h2>Comparaison avec la référence DWSIM</h2><p>Valable aux réglages nominaux, sans recyclage.</p><div class="scroll"><table id="cmp"></table></div></section>
+<section><h2>Journal</h2><button id="csv">Télécharger CSV</button> <button id="log">Télécharger .log</button><div class="scroll" id="jr"></div></section></div></main>
+<script src="script.js"></script></html>
