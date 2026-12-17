@@ -7,9 +7,7 @@ Groupe 12 — Documentation scientifique
 
 .. note::
 
-   Cette documentation constitue le rapport scientifique du projet.
-   Les pages initiales sont des consignes à développer ; elles ne décrivent
-   pas une étude déjà réalisée.
+   Cette documentation constitue le rapport scientifique du projet. La partie DWSIM reste à compléter.
 
 .. toctree::
    :maxdepth: 2
