@@ -1,0 +1,53 @@
+scenario,grandeur,unite,valeur
+nominal,li2co3_kg_h,kg/h,60.183
+nominal,rendement_li_pct,%,74.01
+nominal,purete_pct,%,99.799
+nominal,mg_li,kg/kg,3.237
+nominal,na2co3_par_li2co3,kg/kg,3.717
+nominal,q_h101_kw,kW,86.225
+nominal,q_cristallisation_kw,kW,3.982
+nominal,conversion_r103_pct,%,82.006
+nominal,sigma,-,0.5
+nominal,L50_um,µm,25.011
+nominal,r_critique_nm,nm,3.481
+nominal,nacl_g_100g,g/100 g eau,14.164
+nominal,ecart_bilan_pct,%,-0.0
+recyclage_90,li2co3_kg_h,kg/h,69.682
+recyclage_90,rendement_li_pct,%,85.693
+recyclage_90,purete_pct,%,99.813
+recyclage_90,mg_li,kg/kg,2.657
+recyclage_90,na2co3_par_li2co3,kg/kg,3.039
+recyclage_90,q_h101_kw,kW,136.055
+recyclage_90,q_cristallisation_kw,kW,4.61
+recyclage_90,conversion_r103_pct,%,77.951
+recyclage_90,sigma,-,0.586
+recyclage_90,L50_um,µm,23.02
+recyclage_90,r_critique_nm,nm,3.062
+recyclage_90,nacl_g_100g,g/100 g eau,12.086
+recyclage_90,ecart_bilan_pct,%,0.0
+solaire_faible,li2co3_kg_h,kg/h,32.35
+solaire_faible,rendement_li_pct,%,39.783
+solaire_faible,purete_pct,%,99.718
+solaire_faible,mg_li,kg/kg,5.451
+solaire_faible,na2co3_par_li2co3,kg/kg,10.435
+solaire_faible,q_h101_kw,kW,387.559
+solaire_faible,q_cristallisation_kw,kW,2.14
+solaire_faible,conversion_r103_pct,%,42.308
+solaire_faible,sigma,-,0.73
+solaire_faible,L50_um,µm,14.828
+solaire_faible,r_critique_nm,nm,2.574
+solaire_faible,nacl_g_100g,g/100 g eau,18.479
+solaire_faible,ecart_bilan_pct,%,-0.0
+sous_stoechiometrie,li2co3_kg_h,kg/h,50.211
+sous_stoechiometrie,rendement_li_pct,%,61.748
+sous_stoechiometrie,purete_pct,%,75.343
+sous_stoechiometrie,mg_li,kg/kg,3.237
+sous_stoechiometrie,na2co3_par_li2co3,kg/kg,3.627
+sous_stoechiometrie,q_h101_kw,kW,76.835
+sous_stoechiometrie,q_cristallisation_kw,kW,3.322
+sous_stoechiometrie,conversion_r103_pct,%,68.419
+sous_stoechiometrie,sigma,-,0.465
+sous_stoechiometrie,L50_um,µm,25.018
+sous_stoechiometrie,r_critique_nm,nm,3.697
+sous_stoechiometrie,nacl_g_100g,g/100 g eau,15.088
+sous_stoechiometrie,ecart_bilan_pct,%,0.0
