@@ -34,10 +34,10 @@ Traçabilité
    :header-rows: 1
 
    "Élément","Source"
-   "Alimentation, bilan, taux d'évaporation et de précipitation","Cahier des charges"
-   "Solubilité de Li₂CO₃","Cahier des charges"
-   "Préchauffage et capacité calorifique","Cahier des charges"
+   "Alimentation, bilan, taux d'évaporation et de précipitation","Article scientifique; Modeling of an Ideal Solar Evaporation Pond for Lithium Extraction from Brines (2025). MDPI – Article"
+   "Solubilité de Li₂CO₃","Solubility and Thermodynamics of Lithium Carbonate in Its Precipitation Mother Liquors (2025). MDPI Article"
+   "Préchauffage et capacité calorifique","Physicothermal Properties of Aqueous Sodium Chloride Solutions (2014). Wiley Article"
    "Sursaturation, germe critique, rendement, recyclage","Cours"
-   "Effet d'ion commun simplifié et calage","Hypothèse du groupe"
-   "Constantes cinétiques et évaporation solaire","Hypothèse du groupe"
-   "Déploiement","Documentation Vercel"
+   "Effet d'ion commun simplifié et calage","Solubility and Thermodynamics of Lithium Carbonate in Its Precipitation Mother Liquors (2025). Full scientific article"
+   "Constantes cinétiques et évaporation solaire","Semi-empirical model of brine evaporation rate in lithium processing (2025). Wiley – Research article"
+   "Déploiement","Documentation officielle de Vercel"
