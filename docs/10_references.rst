@@ -57,11 +57,6 @@ les propriétés physico-chimiques et les phénomènes étudiés :
    Industrial & Engineering Chemistry Research, 61(36), 13589-13602.
    https://doi.org/10.1021/acs.iecr.2c01397
 
-Valeurs encore sans source
---------------------------
-
-Hypothèses à justifier : rendement solaire, loi d'activité de l'eau, constantes cinétiques, énergie interfaciale,
-enthalpie de cristallisation, solubilité de NaCl, chaleur latente, masses volumiques, ratio et efficacité de lavage.
 
 Traçabilité
 -----------
