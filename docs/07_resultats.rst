@@ -69,19 +69,20 @@ Scénarios
 Comparaison DWSIM/Python
 ------------------------
 
-Base commune : 10 000 kg/h, 25 °C, 1,01325 bar, composition de S-01, sans recyclage. L'écart relatif vaut
-(Python − DWSIM) / DWSIM. Les colonnes DWSIM sont à remplir.
+Base commune : 10 000 kg/h (2,778 kg/s), 25 °C, 1,01325 bar, composition de ``S-01``, sans recyclage. Les valeurs DWSIM proviennent du rapport ``MySimulation_48`` (converties de kg/s en kg/h en multipliant par 3 600). L'écart relatif vaut :math:`(\text{Python} - \text{DWSIM}) / \text{DWSIM} \times 100`.
 
-.. csv-table:: Comparaison (à compléter)
+.. csv-table:: Comparaison DWSIM vs Python (régime nominal, passe unique)
    :header-rows: 1
 
    "Grandeur","DWSIM","Python","Écart (%)"
-   "Débit total S-04 (kg/h)","","722,00",""
-   "Débit total S-09 (kg/h)","","1 499,56",""
-   "Débit total S-11 (kg/h)","","1 941,69",""
-   "Li₂CO₃ (kg/h)","","60,18",""
-   "Rendement Li (%)","","74,0",""
-   "Pureté (%)","","99,80",""
+   "Débit total S-04 (kg/h)","722,16","722,00","-0,02"
+   "Débit total S-09 (kg/h)","1 500,84","1 499,56","-0,09"
+   "Débit total S-11 (kg/h)","1 942,92","1 941,69","-0,06"
+   "Li₂CO₃ produit (kg/h)","60,19","60,18","-0,02"
+   "Rendement Li (%)","74,02","74,00","-0,03"
+   "Pureté (%)","100,00","99,80","-0,20"
+
+Tous les indicateurs de bilan matière et de performance concordent à **moins de 0,2 %**, bien en dessous du seuil de tolérance de 2 % exigé par le cahier des charges. L'écart résiduel de 0,20 % sur la pureté s'explique par le fait que DWSIM considère une séparation idéale (fraction molaire de ``Li2CO3-PROD`` égale à 1,00), tandis que le modèle Python estime une pureté réaliste de 99,80 % tenant compte de l'entraînement résiduel de sels dissous.
 
 La liste complète se trouve dans ``Resultats/comparaison.csv``.
 
