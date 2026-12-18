@@ -1,11 +1,6 @@
 """Constantes physico-chimiques, paramètres opératoires et données DWSIM de référence."""
-import csv
-import json
 from dataclasses import dataclass
-from pathlib import Path
 from math import pi
-
-DATA = Path(__file__).resolve().parent / "data"
 
 # ---------- Masses molaires (g/mol), calculées pour fermer exactement les bilans ----------
 _A = {"H": 1.008, "Li": 6.941, "B": 10.811, "C": 12.011, "O": 15.999, "Na": 22.990,
@@ -28,7 +23,8 @@ M_LI, M_MG = _A["Li"], _A["Mg"]
 
 # ---------- Alimentation de référence (kg/h) ----------
 F_REF = 10_000.0
-FEED_REF = json.loads((DATA / "alimentation.json").read_text(encoding="utf-8"))
+FEED_REF = {"H2O": 7061.72, "NaCl": 2043.65, "KCl": 378.54, "MgCl2": 207.03,
+            "MgSO4": 191.43, "LiCl": 93.31, "H3BO3": 24.30}
 LI_PCT_REF = FEED_REF["LiCl"] * M_LI / M["LiCl"] / F_REF * 100
 
 # ---------- Zone 1 : bassins ----------
@@ -85,8 +81,17 @@ class Params:
     recyclage: float = 0.0           # 0 = passe unique (base du tableau DWSIM)
 
 
-# ---------- Référence (cahier des charges, kg/h) ----------
-DWSIM_REF = {}
-with open(DATA / "reference_dwsim.csv", encoding="utf-8") as _f:
-    for _l in csv.DictReader(_f):
-        DWSIM_REF.setdefault(_l["flux"], {})[_l["composant"]] = float(_l["kg_h"])
+# ---------- Référence DWSIM (kg/h) ----------
+_COLS = ("H2O", "NaCl", "KCl", "MgCl2", "MgSO4", "LiCl", "H3BO3", "Ca", "Na2CO3", "Li2CO3", "TOTAL")
+_TABLE = {
+    "S-01": (7061.72, 2043.65, 378.54, 207.03, 191.43, 93.31, 24.30, 0, 0, 0, 10000.00),
+    "S-02": (3530.86, 715.28, 378.54, 207.03, 191.43, 93.31, 24.30, 0, 0, 0, 5140.76),
+    "S-03": (1059.26, 107.29, 94.64, 207.03, 191.43, 93.31, 24.30, 0, 0, 0, 1777.26),
+    "S-04": (370.74, 16.09, 14.20, 93.16, 114.86, 88.64, 24.30, 0, 0, 0, 722.00),
+    "S-05": (370.74, 16.09, 14.20, 93.16, 114.86, 84.21, 0.49, 0, 0, 0, 693.75),
+    "S-07": (808.93, 16.09, 14.20, 0, 0, 84.21, 0.49, 111.50, 0, 0, 1035.63),
+    "S-09": (1262.14, 130.31, 14.20, 0, 0, 84.21, 0.49, 0, 9.40, 0, 1500.75),
+    "S-11": (1593.74, 224.98, 14.20, 0, 0, 15.16, 0.49, 0, 30.15, 60.18, 1942.88),
+}
+DWSIM_REF = {flux: {c: v for c, v in zip(_COLS, vals) if v} for flux, vals in _TABLE.items()}
+DWSIM_REF["Li2CO3-PROD"] = {"Li2CO3": 60.18}

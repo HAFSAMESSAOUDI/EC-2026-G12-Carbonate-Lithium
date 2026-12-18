@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulation 3D · Li₂CO₃</title><link rel="stylesheet" href="style.css"><script defer src="common.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<header><h1>Simulation 3D de l’usine</h1>Glisser pour tourner · molette pour zoomer · les réglages mettent à jour la scène</header>
+<main class="one wide"><section class="bar"><label>Débit (kg/h)<output id="o_debit">10000</output><input type="range" id="debit" min="5000" max="20000" step="500" value="10000"></label>
+<label>Évap. bassin 1<output id="o_evap1">0.5</output><input type="range" id="evap1" min=".2" max=".8" step=".01" value=".5"></label>
+<label>Évap. bassin 2<output id="o_evap2">0.7</output><input type="range" id="evap2" min=".3" max=".85" step=".01" value=".7"></label>
+<label>Évap. bassin 3<output id="o_evap3">0.65</output><input type="range" id="evap3" min=".3" max=".85" step=".01" value=".65"></label></section>
+<section id="kpi"></section><div class="flex3"><div id="v"></div><aside id="pn"><h2>Légende des équipements</h2><p>Cliquez sur un nom (dans la scène ou ici) pour le repérer.</p></aside></div></main>
+<script src="sim3d.js"></script></html>

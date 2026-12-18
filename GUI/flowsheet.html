@@ -1,0 +1,7 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flowsheet · Li₂CO₃</title><link rel="stylesheet" href="style.css"><script defer src="common.js"></script>
+<header><h1>Flowsheet du procédé</h1>Style DWSIM : cliquez sur un flux pour voir sa composition</header>
+<main class="one wide"><section class="bar"><label>Débit (kg/h)<output id="od">10000</output><input type="range" id="debit" min="5000" max="20000" step="500" value="10000"></label>
+<label>T R-103 (°C)<output id="ot">85</output><input type="range" id="t_r103" min="60" max="95" step="1" value="85"></label></section>
+<div class="flex"><section><svg id="fs" viewBox="0 30 1100 550"></svg></section><section><h2 id="pt">Flux</h2><div id="pc">Cliquez sur un flux.</div></section></div><section><h2>Vérification des bilans de matière (passe unique, sans recyclage)</h2><p>Chaque bloc doit avoir Σ entrées = Σ sorties. Cliquez sur un équipement pour voir son bilan, sur un flux pour sa composition.</p><div class="scroll"><table id="bal"></table></div></section></main>
+<script src="flowsheet.js"></script></html>

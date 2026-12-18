@@ -1,0 +1,9 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Optimisation · Li₂CO₃</title><script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script><link rel="stylesheet" href="style.css"><script defer src="common.js"></script>
+<header><h1>Optimisation du procédé</h1>Recherche des meilleurs réglages sous contraintes de pureté (≥ 99,2 %) et de Mg/Li (≤ 5)</header>
+<main class="one"><section><h2>Objectif</h2><div class="inp">
+<label>Fonction objectif<select id="objectif"><option value="profit">Profit horaire ($/h)</option><option value="production">Production de Li₂CO₃ (kg/h)</option></select></label>
+<label>Prix Li₂CO₃ ($/kg)<input id="p_li" type="number" value="10" step=".5"></label><label>Prix Na₂CO₃ ($/kg)<input id="p_soude" type="number" value=".3" step=".05"></label>
+<label>Prix Ca(OH)₂ ($/kg)<input id="p_chaux" type="number" value=".15" step=".05"></label><label>Énergie ($/kWh)<input id="p_energie" type="number" value=".05" step=".01"></label></div>
+<button class="big" id="go">Lancer l’optimisation</button> <span id="st"></span></section>
+<div id="res"></div></main><script src="optim.js"></script></html>
